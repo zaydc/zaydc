@@ -30,8 +30,8 @@ Python · FastAPI · Java · Spring Boot · TypeScript · JavaScript · React ·
 
 🚀 **Projects**
 
-- **Alternance Copilot**: LLM-powered job application automation (FastAPI, React + TypeScript, pytest and Vitest tests, GitHub Actions CI)
-- **ML Pneumonia**: chest X-ray classification, with an API and a React + TypeScript interface
+- **[Alternance Copilot](https://github.com/zaydc/alternance-copilot)** : LLM-powered job application automation (FastAPI, React + TypeScript, pytest and Vitest tests, GitHub Actions CI)
+- **[ML Pneumonia](https://github.com/zaydc/ml-pneumonie)**: chest X-ray classification, with an API and a React + TypeScript interface
 - **[Diplomaatique](https://github.com/zaydc/diplomaatique)**: extracting data from French prefectural orders (OCR text to JSON, Python, regex), team of 5
 
 🎯 **Goal**
