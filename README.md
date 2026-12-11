@@ -9,7 +9,7 @@ Python · FastAPI · Java · Spring Boot · TypeScript · JavaScript · React ·
 🚀 **Projets**
 
 - **Alternance Copilot** : automatisation de candidatures par LLM (API FastAPI, interface React + TypeScript, tests pytest et Vitest, CI GitHub Actions)
-- **ML Pneumonie** : classification de radios thoraciques, avec une API et une interface React + TypeScript
+- **[ML Pneumonie](https://github.com/zaydc/ml-pneumonie)** : classification de radios thoraciques, avec une API et une interface React + TypeScript
 - **[Diplomaatique](https://github.com/zaydc/diplomaatique)** : extraction d'arrêtés préfectoraux depuis des textes OCR vers du JSON (Python, regex), projet en équipe de 5
 
 🎯 **Objectif**
